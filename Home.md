@@ -17,6 +17,6 @@ Es por esto que se ha tomado la determinación de crear este proyecto.
 
 En esta wiki encontraremos las siguientes secciones:
 
-- Biografía de Alfredo Forcano, el autor original del mapa.
+- [Biografía de Alfredo Forcano](Biografía), el autor original del mapa.
 - Convenciones que se han seguido a la hora de vectorizar el mapa.
 - Compendio de líneas ferroviarias y estaciones que el mapa muestra, con un gran trabajo de documentación detrás pues el mapa era en buena parte ilegible debido a su baja resolución.
